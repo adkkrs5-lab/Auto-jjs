@@ -210,7 +210,7 @@ local function CreateGUI()
     StatusLabel.TextSize = 12
     StatusLabel.ZIndex = 2
     
-    -- Lógica dos botões Minimizar e Desexecutar
+    -- Lógica dos botões Minimizar e Desexecutar (CORRIGIDO)
     MinBtn.MouseButton1Click:Connect(function()
         minimized = not minimized
         if minimized then
